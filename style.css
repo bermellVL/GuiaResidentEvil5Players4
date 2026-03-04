@@ -1,0 +1,533 @@
+﻿:root {
+    --primary: #8b9d33; /* Verde militar */
+    --accent: #f1c40f;
+    --dark: #0a0a0a;
+    --gray: #1a1a1a;
+    --gray-light: #2a2a2a;
+    --text: #e0e0e0;
+    --text-light: #aaa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--dark);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .logo { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 5%; background: rgba(0, 0, 0, 0.9);
+    border-bottom: 2px solid var(--primary);
+    position: sticky; top: 0; z-index: 1000;
+}
+
+.logo { font-size: 1.8rem; font-weight: bold; letter-spacing: 2px; }
+.logo span { color: var(--primary); }
+.nav-links { display: flex; list-style: none; flex-wrap: wrap; }
+.nav-links li a { color: white; text-decoration: none; margin-left: 1.5rem; font-weight: bold; font-size: 0.9rem; }
+.nav-links li a:hover, .nav-links li a.active { color: var(--primary); }
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.9)),
+                url('https://wallpapers.com/images/featured/resident-evil-5-pictures-s8f65p1o8v05e9ep.jpg') center/cover;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    padding: 2rem;
+}
+
+.hero-content { max-width: 800px; }
+.hero h1 { font-size: 3.5rem; letter-spacing: 5px; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; color: var(--text-light); }
+
+.btn-main, .btn-secondary {
+    display: inline-block; padding: 15px 30px;
+    text-decoration: none; font-weight: bold; margin-top: 20px;
+    border-radius: 3px; transition: 0.3s; margin-right: 1rem;
+}
+
+.btn-main { background: var(--primary); color: black; }
+.btn-main:hover { background: #acc43d; transform: scale(1.05); }
+
+.btn-secondary { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
+.btn-secondary:hover { background: var(--primary); color: black; }
+
+/* Content Wrapper */
+.content-wrapper { padding: 3rem 5%; max-width: 1200px; margin: 0 auto; }
+
+/* Guide Sections */
+.guide-section {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-left: 5px solid var(--primary);
+    border-radius: 5px;
+}
+
+.section-heading {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary);
+}
+
+.guide-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin: 1rem 0;
+    box-shadow: 0 0 20px rgba(139, 157, 51, 0.2);
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .intro-content { grid-template-columns: 1fr; }
+}
+
+.intro-text h3 { color: var(--primary); margin-top: 1.5rem; margin-bottom: 1rem; }
+
+.info-list, .numbered-list, .item-types, .management-tips,
+.conservation-tips, .ammo-locations, .scoring-factors, .upgrades-list {
+    list-style: disc;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+
+.info-list li, .numbered-list li, .item-types li, .management-tips li,
+.conservation-tips li, .ammo-locations li, .scoring-factors li, .upgrades-list li {
+    margin-bottom: 0.8rem;
+}
+
+.numbered-list { list-style: decimal; }
+
+.warning-box {
+    background: rgba(241, 196, 15, 0.15);
+    border-left: 4px solid var(--accent);
+    padding: 1rem;
+    margin: 1.5rem 0;
+    border-radius: 3px;
+}
+
+.tip-box {
+    background: rgba(139, 157, 51, 0.15);
+    border-left: 4px solid var(--primary);
+    padding: 1rem;
+    margin: 1.5rem 0;
+    border-radius: 3px;
+    color: var(--text);
+}
+
+.tip-box.final-tip {
+    text-align: center;
+    background: rgba(139, 157, 51, 0.2);
+    border: 2px solid var(--primary);
+    font-size: 1.1rem;
+}
+
+/* Controls Grid */
+.controls-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.control-card {
+    background: var(--gray-light);
+    padding: 1.5rem;
+    border-radius: 5px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.control-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(139, 157, 51, 0.2);
+}
+
+.control-card h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.control-list {
+    list-style: none;
+}
+
+.control-list li {
+    margin-bottom: 0.8rem;
+    padding-left: 1rem;
+}
+
+/* Weapons Grid */
+.weapons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.weapon-card, .enemy-card {
+    background: var(--gray-light);
+    padding: 1.5rem;
+    border-radius: 5px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.weapon-card:hover, .enemy-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(139, 157, 51, 0.2);
+}
+
+.weapon-card h3, .enemy-card h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.weapon-img, .enemy-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+    filter: brightness(0.8) contrast(1.1);
+}
+
+.weapon-card p, .enemy-card p {
+    color: var(--text-light);
+    margin-bottom: 0.8rem;
+}
+
+.weapon-card ul, .enemy-card ul {
+    list-style: disc;
+    margin-left: 1.5rem;
+}
+
+.weapon-card li, .enemy-card li {
+    margin-bottom: 0.5rem;
+}
+
+/* Special Weapons */
+.special-weapons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.special-card {
+    background: rgba(241, 196, 15, 0.1);
+    border: 1px solid var(--accent);
+    padding: 1rem;
+    border-radius: 3px;
+    color: var(--text);
+}
+
+/* Ammo System */
+.ammo-types {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.ammo-type {
+    background: var(--gray-light);
+    padding: 1.5rem;
+    border-radius: 3px;
+    border-left: 3px solid var(--primary);
+}
+
+.ammo-type strong {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Difficulty Grid */
+.difficulty-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.difficulty-card {
+    background: var(--gray-light);
+    padding: 2rem;
+    border-radius: 5px;
+    border: 2px solid #333;
+    transition: 0.3s;
+}
+
+.difficulty-card.easy { border-top: 3px solid #2ecc71; }
+.difficulty-card.medium { border-top: 3px solid #f39c12; }
+.difficulty-card.hard { border-top: 3px solid #e74c3c; }
+.difficulty-card.insane { border-top: 3px solid #9b59b6; }
+
+.difficulty-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(139, 157, 51, 0.2);
+}
+
+.difficulty-card h3 {
+    margin-bottom: 1rem;
+}
+
+.difficulty-features {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.difficulty-features li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+}
+
+.difficulty-note {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-top: 1rem;
+    font-style: italic;
+}
+
+/* Chapters Container */
+.chapters-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.chapter-card {
+    background: var(--gray-light);
+    padding: 1.5rem;
+    border-radius: 5px;
+    border-left: 4px solid var(--primary);
+    transition: 0.3s;
+}
+
+.chapter-card:hover {
+    box-shadow: 0 0 15px rgba(139, 157, 51, 0.2);
+    transform: translateY(-3px);
+}
+
+.chapter-card h3 {
+    color: var(--primary);
+    margin-bottom: 0.8rem;
+}
+
+.chapter-card p {
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.chapter-tips {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1rem;
+    border-radius: 3px;
+    margin-top: 1rem;
+}
+
+.chapter-tips strong {
+    color: var(--primary);
+}
+
+.chapter-tips ul {
+    list-style: disc;
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.chapter-tips li {
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+}
+
+/* Enemies Grid */
+.enemies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+/* Market Info */
+.market-info h3 {
+    color: var(--primary);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.money-sources {
+    list-style: disc;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+
+.purchase-guide {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.early-game, .mid-game, .late-game {
+    background: var(--gray-light);
+    padding: 1.5rem;
+    border-radius: 3px;
+    border-left: 3px solid var(--primary);
+}
+
+.early-game strong, .mid-game strong, .late-game strong {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.early-game ul, .mid-game ul, .late-game ul {
+    list-style: disc;
+    margin-left: 1.5rem;
+}
+
+.early-game li, .mid-game li, .late-game li {
+    margin-bottom: 0.5rem;
+}
+
+/* Scoring System */
+.scoring-system h3 {
+    color: var(--primary);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.ranking-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.rank {
+    padding: 1rem;
+    border-radius: 3px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+.rank.gold { background: #f39c12; }
+.rank.silver { background: #95a5a6; }
+.rank.bronze { background: #cd7f32; }
+.rank.common { background: #34495e; color: white; }
+
+/* General Tips List */
+.general-tips-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.tip-item {
+    background: var(--gray-light);
+    padding: 1.5rem;
+    border-radius: 5px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.tip-item:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(139, 157, 51, 0.2);
+}
+
+.tip-item h3 {
+    color: var(--primary);
+    margin-bottom: 0.8rem;
+}
+
+.tip-item p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+/* Grid Help */
+.section-title { font-size: 2.5rem; margin-bottom: 2rem; border-left: 5px solid var(--primary); padding-left: 15px; }
+.grid-guia { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+
+.card {
+    background: var(--gray); border: 1px solid #333; transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover { border-color: var(--primary); transform: translateY(-5px); }
+
+.card-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    filter: sepia(30%) grayscale(20%) brightness(0.8);
+    transition: 0.3s;
+}
+.card:hover .card-img { filter: sepia(0%) grayscale(0%) brightness(1); }
+.card h3 { padding: 15px 20px 5px; }
+.card p { padding: 0 20px 20px; color: #aaa; font-size: 0.9rem; }
+
+/* Mod Section */
+.mod-section { background: #111; border-top: 1px solid #333; padding: 4rem 0; }
+.mod-content { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding: 0 5%; }
+
+@media (max-width: 768px) {
+    .mod-content { grid-template-columns: 1fr; }
+    .mod-visual { display: none; }
+    .nav-links { gap: 0.5rem; }
+    .nav-links li a { margin-left: 0.5rem; }
+}
+
+.mod-visual {
+    height: 300px;
+    background: url('https://m.media-amazon.com/images/I/71uV6n48bKL._AC_UF1000,1000_QL80_.jpg') center/cover;
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 20px rgba(139, 157, 51, 0.3);
+}
+
+.steps { list-style: none; margin-top: 20px; }
+.steps li { margin-bottom: 15px; display: flex; align-items: center; }
+.steps span {
+    background: var(--primary); color: black; width: 30px; height: 30px;
+    display: flex; justify-content: center; align-items: center;
+    border-radius: 50%; margin-right: 15px; font-weight: bold; flex-shrink: 0;
+}
+
+.warning {
+    background: rgba(241, 196, 15, 0.1); border: 1px solid var(--accent);
+    padding: 15px; margin-top: 20px; color: var(--accent); font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #050505;
+    font-size: 0.8rem;
+    color: #555;
+    border-top: 1px solid #333;
+    margin-top: 3rem;
+}

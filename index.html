@@ -1,0 +1,670 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RE5: Guía Completa - Principiantes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">RE<span>5</span> HUB</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Guía Principiantes</a></li>
+            <li><a href="guia.html">Guía Avanzada</a></li>
+            <li><a href="enemigos.html">Enemigos</a></li>
+            <li><a href="mod.html">Mod 4 Jugadores</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>GUÍA COMPLETA PARA PRINCIPIANTES</h1>
+            <p>Resident Evil 5 - Todo lo que necesitas saber para comenzar tu aventura en Kijuju</p>
+        </div>
+    </header>
+
+    <div class="content-wrapper">
+        <!-- INTRODUCCIÓN -->
+        <section class="guide-section">
+            <h2 class="section-heading">Introducción a Resident Evil 5</h2>
+            <div class="intro-content">
+                <img src="img/portada.jpg" alt="RE5 Cover" class="guide-image">
+                <div class="intro-text">
+                    <p><strong>Resident Evil 5</strong> es un videojuego de acción y horror de 2009 desarrollado por Capcom. El juego sigue a Chris Redfield y Sheva Alomar mientras investigan una organización bioterrorista en la región de Kijuju, África Occidental.</p>
+
+                    <h3>Información Clave:</h3>
+                    <ul class="info-list">
+                        <li><strong>Año de lanzamiento:</strong> 2009</li>
+                        <li><strong>Género:</strong> Acción / Horror Survival</li>
+                        <li><strong>Plataformas:</strong> PS3, Xbox 360, PC (Emulación), Switch</li>
+                        <li><strong>Duración:</strong> 15-20 horas (campaña principal)</li>
+                        <li><strong>Modo:</strong> Single Player o Cooperativo (2 jugadores)</li>
+                        <li><strong>Dificultades:</strong> Normal, Difícil, Profesional</li>
+                    </ul>
+
+                    <h3>Argumento Principal:</h3>
+                    <p>Hace 10 años, Chris Redfield fue parte de la operación Rockbreaker para destruir Umbrella Corporation. Ahora, en 2013, resurge una amenaza similar en Kijuju. Chris es enviado para investigar, acompañado de Sheva Alomar, una agente local de la BSAA (Bioterrorism Security Assessment Alliance).</p>
+
+                    <div class="warning-box">
+                        <strong>⚠️ Nota para nuevos jugadores:</strong> Este es el quinto juego de la serie, pero puedes disfrutarlo sin haber jugado los anteriores. La historia es self-contained.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTROLES BÁSICOS -->
+        <section class="guide-section">
+            <h2 class="section-heading">Controles Básicos</h2>
+            <p>Resident Evil 5 puede jugarse con gamepad (recomendado) o teclado. Aquí están los controles más importantes:</p>
+
+            <div class="controls-grid">
+                <div class="control-card">
+                    <h3>Movimiento y Acción</h3>
+                    <ul class="control-list">
+                        <li><strong>Stick Analógico Izquierdo:</strong> Mover personaje</li>
+                        <li><strong>Stick Analógico Derecho:</strong> Mirar alrededor</li>
+                        <li><strong>LT/L2:</strong> Apuntar arma</li>
+                        <li><strong>RT/R2:</strong> Disparar</li>
+                        <li><strong>RB/R1:</strong> Recargar</li>
+                    </ul>
+                </div>
+
+                <div class="control-card">
+                    <h3>Inventario y Objetos</h3>
+                    <ul class="control-list">
+                        <li><strong>Y/Triangle:</strong> Abrir inventario</li>
+                        <li><strong>X/Square:</strong> Usar/Tomar objeto</li>
+                        <li><strong>A/Cross:</strong> Saltar/Rodar</li>
+                        <li><strong>B/Circle:</strong> Cancelar/Retroceder</li>
+                        <li><strong>LB/L1:</strong> Cambiar arma</li>
+                    </ul>
+                </div>
+
+                <div class="control-card">
+                    <h3>Cuerpo a Cuerpo y Especial</h3>
+                    <ul class="control-list">
+                        <li><strong>X/Square (sin arma):</strong> Ataque cuerpo a cuerpo</li>
+                        <li><strong>A/Cross (en combo):</strong> Ataque especial</li>
+                        <li><strong>LB/L1 + RB/R1:</strong> Movimiento especial</li>
+                        <li><strong>D-Pad Arriba:</strong> Llamar al aliado</li>
+                        <li><strong>Start:</strong> Menú de pausa</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Consejo:</strong> En PC con teclado, puedes remapear todos los controles en el menú de opciones. Ajusta los controles según lo que sea más cómodo para ti.
+            </div>
+        </section>
+
+        <!-- SISTEMA DE INVENTARIO -->
+        <section class="guide-section">
+            <h2 class="section-heading">Sistema de Inventario Explicado</h2>
+            <p>El inventario en RE5 es diferente a otros juegos. Aquí está organizado por espacio físico (como una maleta), no por número de objetos.</p>
+
+            <div class="inventory-explanation">
+                <h3>Cómo Funciona:</h3>
+                <ul class="numbered-list">
+                    <li>Tu inventario tiene un espacio limitado (60 "cuadros" al inicio)</li>
+                    <li>Cada arma, munición y objeto ocupa cierto espacio</li>
+                    <li>Las pistolas ocupan 3x4 cuadros, rifles más espacio</li>
+                    <li>Las municiones ocupan muy poco espacio</li>
+                    <li>Las hierbas ocupan 1 cuadro cada una</li>
+                </ul>
+
+                <h3>Tipos de Espacios (Cuadros):</h3>
+                <ul class="item-types">
+                    <li>🔫 <strong>Armas:</strong> Pistolas (2x4), Escopetas (3x4), Rifles (3x6)</li>
+                    <li>🟡 <strong>Hierbas Verdes:</strong> Cura menor - 1 cuadro</li>
+                    <li>🔴 <strong>Hierbas Rojas:</strong> Cura moderada - 1 cuadro</li>
+                    <li>📦 <strong>Munición:</strong> Varía según tipo - 0.5-1 cuadros</li>
+                    <li>💰 <strong>Tesoros:</strong> Según tamaño - 1-3 cuadros</li>
+                    <li>🔒 <strong>Llaves/Documentos:</strong> 1 cuadro</li>
+                </ul>
+
+                <h3>Gestión del Inventario:</h3>
+                <p><strong>Esto es CRÍTICO:</strong> Debes reorganizar constantemente tu inventario. Ordena tus armas eficientemente:</p>
+                <ul class="management-tips">
+                    <li>Lleva 2-3 armas máximo (pistola + escopeta/rifle)</li>
+                    <li>Coloca la munición junto a su arma correspondiente</li>
+                    <li>Mantén espacio libre para atrapadores (items encontrados)</li>
+                    <li>Vende o descarta armas que no uses</li>
+                </ul>
+
+                <div class="tip-box">
+                    <strong>Pro Tip:</strong> Abre tu inventario frecuentemente. Puedes usarlo como "pausa táctica" para reorganizar mientras piensas en tu estrategia.
+                </div>
+            </div>
+        </section>
+
+        <!-- TIPOS DE ARMAS -->
+        <section class="guide-section">
+            <h2 class="section-heading">Tipos de Armas y Rol en RE5</h2>
+            <p>Cada arma tiene su propósito. Aquí explicamos cuáles son mejores para cada situación:</p>
+
+            <div class="weapons-grid">
+                <div class="weapon-card">
+                    <h3>🔫 Pistolas</h3>
+                    <img src="https://wiki.resident-evil.com/images/0/0c/Matilda_Handgun_RE5.png" alt="Pistola RE5" class="weapon-img">
+                    <p><strong>Rango:</strong> Corto a Medio</p>
+                    <p><strong>Cadencia:</strong> Media | <strong>Daño:</strong> Bajo</p>
+                    <ul>
+                        <li>Perfectas para principiantes</li>
+                        <li>Excelente precisión</li>
+                        <li>Munición abundante</li>
+                        <li>Ideal para aturdimientos</li>
+                    </ul>
+                    <p><strong>Mejores para:</strong> Enemigos pequeños, combate a distancia</p>
+                </div>
+
+                <div class="weapon-card">
+                    <h3>🔪 Escopetas</h3>
+                    <img src="https://wiki.resident-evil.com/images/a/af/Ithaca_M37_RE5.png" alt="Escopeta RE5" class="weapon-img">
+                    <p><strong>Rango:</strong> Corto | <strong>Cadencia:</strong> Baja</p>
+                    <p><strong>Daño:</strong> MUY ALTO</p>
+                    <ul>
+                        <li>Arma más poderosa a corta distancia</li>
+                        <li>Un disparo puede derribar enemigos</li>
+                        <li>Munición limitada</li>
+                        <li>Necesita recarga lenta</li>
+                    </ul>
+                    <p><strong>Mejor para:</strong> Jefes, enemigos en grupo cercano</p>
+                </div>
+
+                <div class="weapon-card">
+                    <h3>🎯 Rifles</h3>
+                    <img src="https://wiki.resident-evil.com/images/a/a1/S75_Assault_Rifle_RE5.png" alt="Rifle RE5" class="weapon-img">
+                    <p><strong>Rango:</strong> Largo | <strong>Cadencia:</strong> Auto</p>
+                    <p><strong>Daño:</strong> Medio</p>
+                    <ul>
+                        <li>Disparos automáticos continuos</li>
+                        <li>Excelente para hordas</li>
+                        <li>Consume munición rápido</li>
+                        <li>Requiere más inventario</li>
+                    </ul>
+                    <p><strong>Mejor para:</strong> Múltiples enemigos, cobertura</p>
+                </div>
+
+                <div class="weapon-card">
+                    <h3>🏹 Rifles de Precisión</h3>
+                    <img src="https://wiki.resident-evil.com/images/8/8e/SVD_Sniper_Rifle_RE5.png" alt="Sniper RE5" class="weapon-img">
+                    <p><strong>Rango:</strong> MUY Largo | <strong>Cadencia:</strong> Puntual</p>
+                    <p><strong>Daño:</strong> MUY ALTO</p>
+                    <ul>
+                        <li>Un disparo = un enemigo</li>
+                        <li>Perfecta puntería</li>
+                        <li>Munición escasa</li>
+                        <li>Ideal para Sheva</li>
+                    </ul>
+                    <p><strong>Mejor para:</strong> Eliminar enemigos de lejos</p>
+                </div>
+            </div>
+
+            <h3>Armas Especiales (Encontradas durante el juego):</h3>
+            <div class="special-weapons">
+                <div class="special-card">
+                    <strong>Lanzallamas:</strong> Daño muy alto pero munición limitada. Ideal contra hordas de zombis.
+                </div>
+                <div class="special-card">
+                    <strong>Granada Launcher:</strong> Dispara granadas explosivas. Excelente para jefes.
+                </div>
+                <div class="special-card">
+                    <strong>Lanzador M79:</strong> Una variante de granadas con mayor cadencia.
+                </div>
+            </div>
+
+            <div class="tip-box">
+                <strong>Recomendación para Principiantes:</strong> Usa SIEMPRE una combinación de Pistola (para daño general) + Escopeta (para emergencias cercanas). No inviertas en rifles automáticos hasta modo Profesional.
+            </div>
+        </section>
+
+        <!-- SISTEMA DE MUNICIÓN -->
+        <section class="guide-section">
+            <h2 class="section-heading">Sistema de Munición y Conservación</h2>
+            <p>La munición es tu recurso más valioso en RE5. En modo profesional especialmente, escasea. Aquí te enseñamos a conservarla.</p>
+
+            <div class="ammo-system">
+                <h3>Tipos de Munición:</h3>
+                <div class="ammo-types">
+                    <div class="ammo-type">
+                        <strong>9mm (Pistolas)</strong>
+                        <p>Abundante, baja potencia. Perfecta para entrenamientos.</p>
+                    </div>
+                    <div class="ammo-type">
+                        <strong>Munición de Escopeta</strong>
+                        <p>Escasa pero letal. Úsala solo cuando sea necesario.</p>
+                    </div>
+                    <div class="ammo-type">
+                        <strong>Munición de Rifle</strong>
+                        <p>Moderada. Economiza en hordas pequeñas.</p>
+                    </div>
+                    <div class="ammo-type">
+                        <strong>Munición Especial</strong>
+                        <p>Muy escasa. Solo para jefes.</p>
+                    </div>
+                </div>
+
+                <h3>Consejos para Conservar Munición:</h3>
+                <ol class="conservation-tips">
+                    <li><strong>Ataque Cuerpo a Cuerpo:</strong> Dispara en las rodillas/cabeza para aturdirlo, luego ataca con puño/patada</li>
+                    <li><strong>Precisión:</strong> No dispares sin apuntar. Cada bala cuenta</li>
+                    <li><strong>Aprende dónde está la munición:</strong> Algunos capítulos tienen más munición que otros</li>
+                    <li><strong>Escala de dificultad:</strong> Práctica en Normal para aprender patrones</li>
+                    <li><strong>Aprecia los objetos encontrados:</strong> Vende tesoros para comprar munición en el mercado</li>
+                    <li><strong>Combina hierbas:</strong> Usa Verde + Verde para curaciones eficientes, no desperdicies</li>
+                </ol>
+
+                <h3>Dónde Encontrar Munición:</h3>
+                <p>La munición está distribuida en el mapa. Algunos lugares comunes:</p>
+                <ul class="ammo-locations">
+                    <li>🗺️ <strong>Escritorios y armarios:</strong> Busca dentro de edificios</li>
+                    <li>🗺️ <strong>Cajas de madera:</strong> Rómpe cajas sospechosas</li>
+                    <li>🗺️ <strong>Cadáveres de enemigos derrotados:</strong> A veces dejan munición</li>
+                    <li>🗺️ <strong>Mercado de Sheva:</strong> Compra munición si tienes dinero</li>
+                </ul>
+
+                <div class="tip-box">
+                    <strong>Dato Importante:</strong> Si estás en modo Profesional y se acaba la munición, SIEMPRE tienes armas cuerpo a cuerpo disponibles. No es imposible, solo requiere skill.
+                </div>
+            </div>
+        </section>
+
+        <!-- SISTEMAS DE DIFICULTAD -->
+        <section class="guide-section">
+            <h2 class="section-heading">Modos de Dificultad Explicados</h2>
+            <p>RE5 tiene 4 modos de dificultad principales. Aquí explicamos las diferencias y cuál elegir según tu experiencia:</p>
+
+            <div class="difficulty-grid">
+                <div class="difficulty-card easy">
+                    <h3>🟢 NORMAL</h3>
+                    <p><strong>Para:</strong> Principiantes absolutos</p>
+                    <ul class="difficulty-features">
+                        <li>✅ Munición abundante</li>
+                        <li>✅ Enemigos débiles</li>
+                        <li>✅ Hierbas suficientes</li>
+                        <li>✅ Jefes manejables</li>
+                        <li>❌ Menos dinero</li>
+                    </ul>
+                    <p><strong>Tiempo:</strong> 15-18 horas</p>
+                    <p class="difficulty-note">Ideal para aprender controles y mecánicas</p>
+                </div>
+
+                <div class="difficulty-card medium">
+                    <h3>🟡 DIFÍCIL</h3>
+                    <p><strong>Para:</strong> Jugadores intermedios</p>
+                    <ul class="difficulty-features">
+                        <li>⚠️ Munición moderada</li>
+                        <li>⚠️ Enemigos más fuertes</li>
+                        <li>⚠️ Menos hierbas</li>
+                        <li>⚠️ Jefes desafiantes</li>
+                        <li>✅ Más dinero</li>
+                    </ul>
+                    <p><strong>Tiempo:</strong> 18-20 horas</p>
+                    <p class="difficulty-note">Requiere táctica y conservación de recursos</p>
+                </div>
+
+                <div class="difficulty-card hard">
+                    <h3>🔴 PROFESIONAL</h3>
+                    <p><strong>Para:</strong> Jugadores avanzados</p>
+                    <ul class="difficulty-features">
+                        <li>❌ Munición muy limitada</li>
+                        <li>❌ Enemigos extremadamente fuertes</li>
+                        <li>❌ Pocas hierbas</li>
+                        <li>❌ Jefes brutales</li>
+                        <li>✅ Máximo dinero</li>
+                    </ul>
+                    <p><strong>Tiempo:</strong> 20+ horas</p>
+                    <p class="difficulty-note">Necesita dominio total del juego</p>
+                </div>
+
+                <div class="difficulty-card insane">
+                    <h3>⚫ INFINITE AMMO (Desbloqueable)</h3>
+                    <p><strong>Para:</strong> Segunda pasada / Diversión</p>
+                    <ul class="difficulty-features">
+                        <li>🎮 Munición INFINITA</li>
+                        <li>🎮 Armas especiales disponibles</li>
+                        <li>🎮 Sin consecuencias de munición</li>
+                        <li>🎮 Solo diversión</li>
+                    </ul>
+                    <p><strong>Se desbloquea:</strong> Después de completar Profesional</p>
+                    <p class="difficulty-note">Perfecto para relajarse después del grind</p>
+                </div>
+            </div>
+
+            <h3>Recomendación para Tu Primera Vez:</h3>
+            <p><strong>Comienza en NORMAL.</strong> No avergüenza. El juego está diseñado para que aprendas en dificultad normal, disfrutes de la historia y mejores en siguientes pasadas.</p>
+        </section>
+
+        <!-- GUÍA POR CAPÍTULOS -->
+        <section class="guide-section">
+            <h2 class="section-heading">Guía por Capítulos (Sin Spoilers Mayores)</h2>
+            <p>RE5 tiene 6 capítulos principales. Aquí hay una descripción sin spoilers de qué esperar y tips para cada uno:</p>
+
+            <div class="chapters-container">
+                <div class="chapter-card">
+                    <h3>CAPÍTULO 1: Colinas de Kijuju</h3>
+                    <p><strong>Ubicación:</strong> Exteriores rurales de Kijuju</p>
+                    <p><strong>Duración:</strong> ~2 horas</p>
+                    <p><strong>Dificultad:</strong> 🟢 Iniciación</p>
+                    <p><strong>Lo que aprenderás:</strong> Controles básicos, tu primer combate, mecánicas de cobertura</p>
+                    <div class="chapter-tips">
+                        <strong>💡 Tips:</strong>
+                        <ul>
+                            <li>Tómate tiempo para aprender a apuntar correctamente</li>
+                            <li>Practica aturdimientos en las cabezas y rodillas</li>
+                            <li>Recoge todos los objetos esparcidos (munición, hierbas)</li>
+                            <li>No desperdicies munición en este cap, es abundante</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <h3>CAPÍTULO 2: Habitaciones</h3>
+                    <p><strong>Ubicación:</strong> Instalaciones urbanas y edificios</p>
+                    <p><strong>Duración:</strong> ~2.5 horas</p>
+                    <p><strong>Dificultad:</strong> 🟡 Moderado</p>
+                    <p><strong>Lo que aprenderás:</strong> Primer jefe importante, combate en espacios cerrados</p>
+                    <div class="chapter-tips">
+                        <strong>💡 Tips:</strong>
+                        <ul>
+                            <li>Este capítulo tiene muchas rooms pequeñas - explora todo</li>
+                            <li>El primer jefe requiere estrategia, no fuerza bruta</li>
+                            <li>Comienza a ser cuidadoso con la munición</li>
+                            <li>Aprende a usar la cobertura correctamente</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <h3>CAPÍTULO 3: Sabanas</h3>
+                    <p><strong>Ubicación:</strong> Exteriores más amplios y complejos</p>
+                    <p><strong>Duración:</strong> ~2.5 horas</p>
+                    <p><strong>Dificultad:</strong> 🟡 Moderado-Alto</p>
+                    <p><strong>Lo que aprenderás:</strong> Combate contra múltiples enemigos, puzles ambientales</p>
+                    <div class="chapter-tips">
+                        <strong>💡 Tips:</strong>
+                        <ul>
+                            <li>Hay MUCHOS enemigos juntos - usa granadas/explosivos</li>
+                            <li>Buena oportunidad para practicar ataque cuerpo a cuerpo</li>
+                            <li>Este capítulo es MUY importante para modo Profesional</li>
+                            <li>Guarda munición de escopeta para el final del cap</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <h3>CAPÍTULO 4: Mina</h3>
+                    <p><strong>Ubicación:</strong> Instalación subterránea minera</p>
+                    <p><strong>Duración:</strong> ~2 horas</p>
+                    <p><strong>Dificultad:</strong> 🟡 Moderado</p>
+                    <p><strong>Lo que aprenderás:</strong> Puzles más complejos, enemigos especiales</p>
+                    <div class="chapter-tips">
+                        <strong>💡 Tips:</strong>
+                        <ul>
+                            <li>Hay menos enemigos aquí, más puzles</li>
+                            <li>Introduces enemigos nuevos - aprende sus patrones</li>
+                            <li>Buena oportunidad para recuperarse de munición</li>
+                            <li>Prepárate mentalmente para el Capítulo 5</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <h3>CAPÍTULO 5: Monumento</h3>
+                    <p><strong>Ubicación:</strong> Complejo de estructura antigua</p>
+                    <p><strong>Duración:</strong> ~2.5 horas</p>
+                    <p><strong>Dificultad:</strong> 🔴 DIFÍCIL</p>
+                    <p><strong>Lo que aprenderás:</strong> Jefe más desafiante, combate táctico extremo</p>
+                    <div class="chapter-tips">
+                        <strong>💡 Tips:</strong>
+                        <ul>
+                            <li>JEFE MÁS DURO DEL JUEGO - preparate bien</li>
+                            <li>Necesitas toda tu destreza y munición disponible</li>
+                            <li>Practica este capítulo muchas veces en Normal antes de Difícil</li>
+                            <li>No es vergüenza morir aquí, es diseño del juego</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <h3>CAPÍTULO 6: Escape</h3>
+                    <p><strong>Ubicación:</strong> Instalación completa en colapso</p>
+                    <p><strong>Duración:</strong> ~2 horas</p>
+                    <p><strong>Dificultad:</strong> 🔴 DIFÍCIL</p>
+                    <p><strong>Lo que aprenderás:</strong> Jefe final, combat épico, conclusión</p>
+                    <div class="chapter-tips">
+                        <strong>💡 Tips:</strong>
+                        <ul>
+                            <li>Jefe final es largo pero arena controlable</li>
+                            <li>Hay munición dentro de la arena - búscala</li>
+                            <li>Practica estrategia de evasión + daño</li>
+                            <li>El juego es corto después de este jefe - disfruta el final</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENEMIGOS BÁSICOS -->
+        <section class="guide-section">
+            <h2 class="section-heading">Enemigos Básicos y Cómo Combatirlos</h2>
+            <p>RE5 tiene varios tipos de enemigos. Aquí están los más comunes que encontrarás en los primeros capítulos:</p>
+
+            <div class="enemies-grid">
+                <div class="enemy-card">
+                    <h3>Zombis Infectados (Majini)</h3>
+                    <img src="https://wiki.resident-evil.com/images/1/1f/Majini_RE5.png" alt="Majini" class="enemy-img">
+                    <p><strong>Dificultad:</strong> 🟢 Fácil | <strong>Velocidad:</strong> Media</p>
+                    <p>Los enemigos más comunes. Infectados con el parásito Plagas.</p>
+                    <p><strong>Estrategia:</strong></p>
+                    <ul>
+                        <li>Dispara a la cabeza para aturdirlos</li>
+                        <li>Combina con ataque cuerpo a cuerpo</li>
+                        <li>Pueden venir en grupos - usa granadas</li>
+                        <li>Sin estructura de servidor - golpea directo</li>
+                    </ul>
+                </div>
+
+                <div class="enemy-card">
+                    <h3>Zombis de Armadura (Armored Majini)</h3>
+                    <img src="https://wiki.resident-evil.com/images/8/85/Armored_Majini_RE5.png" alt="Armored Majini" class="enemy-img">
+                    <p><strong>Dificultad:</strong> 🟡 Moderado | <strong>Velocidad:</strong> Lenta</p>
+                    <p>Zombis con protección corporal. Más resistentes.</p>
+                    <p><strong>Estrategia:</strong></p>
+                    <ul>
+                        <li>Dispara las rodillas o cabeza (áreas no protegidas)</li>
+                        <li>Escopeta es muy efectiva</li>
+                        <li>Evita disparar el torso (rebota)</li>
+                        <li>Combate cuerpo a cuerpo funciona mejor</li>
+                    </ul>
+                </div>
+
+                <div class="enemy-card">
+                    <h3>Plaga Voladora</h3>
+                    <img src="https://wiki.resident-evil.com/images/9/9f/Beheaded_Majini_RE5.png" alt="Plaga" class="enemy-img">
+                    <p><strong>Dificultad:</strong> 🟡 Moderado | <strong>Velocidad:</strong> Muy Rápida</p>
+                    <p>Enemigos pequeños y voladores que atacan desde el aire.</p>
+                    <p><strong>Estrategia:</strong></p>
+                    <ul>
+                        <li>Apunta hacia arriba para dispararles</li>
+                        <li>Escopeta es buena pero difícil de acertar</li>
+                        <li>Usa rifle automático para mantener presión</li>
+                        <li>No intentes cuerpo a cuerpo, muy rápidos</li>
+                    </ul>
+                </div>
+
+                <div class="enemy-card">
+                    <h3>Enemigos Acuáticos</h3>
+                    <img src="https://wiki.resident-evil.com/images/5/51/Aquatic_Majini_RE5.png" alt="Acuático" class="enemy-img">
+                    <p><strong>Dificultad:</strong> 🟡 Moderado | <strong>Velocidad:</strong> Media</p>
+                    <p>Infectados que nadan. Solo en secciones acuáticas.</p>
+                    <p><strong>Estrategia:</strong></p>
+                    <ul>
+                        <li>Mantente a distancia del agua si es posible</li>
+                        <li>Dispara cuando salgan del agua</li>
+                        <li>Rifle funciona mejor que escopeta</li>
+                        <li>Rápido en el agua, lento en tierra</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tip-box">
+                <strong>Para más información sobre enemigos especiales y jefes, visita la sección <a href="enemigos.html">Guía de Enemigos</a>.</strong>
+            </div>
+        </section>
+
+        <!-- SISTEMA DE MERCADO -->
+        <section class="guide-section">
+            <h2 class="section-heading">Sistema de Mercado y Mejoras</h2>
+            <p>Sheva ofrece un mercado donde puedes comprar armas, munición, hierbas y mejorar armas. Esto es importante para progresar:</p>
+
+            <div class="market-info">
+                <h3>Dinero (Pesetas):</h3>
+                <ul class="money-sources">
+                    <li>💵 <strong>Matar enemigos:</strong> Dejan dinero al morir</li>
+                    <li>💵 <strong>Vender objetos:</strong> Joyería, artefactos raros</li>
+                    <li>💵 <strong>Resolver puzles:</strong> Algunos puzles dejan dinero</li>
+                </ul>
+
+                <h3>Qué Comprar Según Tu Progreso:</h3>
+                <div class="purchase-guide">
+                    <div class="early-game">
+                        <strong>Primeros Capítulos:</strong>
+                        <ul>
+                            <li>✅ Compra hierbas verdes (muy baratas)</li>
+                            <li>✅ Compra munición de pistola si la necesitas</li>
+                            <li>⚠️ NO compres armas premium aún</li>
+                        </ul>
+                    </div>
+                    <div class="mid-game">
+                        <strong>Capítulos Intermedios:</strong>
+                        <ul>
+                            <li>✅ Compra mejoras para armas (mayor daño)</li>
+                            <li>✅ Compra granadas y explosivos</li>
+                            <li>✅ Invierte en una buena escopeta</li>
+                        </ul>
+                    </div>
+                    <div class="late-game">
+                        <strong>Últimos Capítulos:</strong>
+                        <ul>
+                            <li>✅ Compra todas las mejoras de armas</li>
+                            <li>✅ Satura de munición de escopeta</li>
+                            <li>✅ Compra rifles de francotirador para Sheva</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Mejoras de Armas:</h3>
+                <p>Cada arma puede mejorarse hasta 5 veces. Cada mejora aumenta:</p>
+                <ul class="upgrades-list">
+                    <li>⬆️ <strong>Daño:</strong> Más potencia por disparo</li>
+                    <li>⬆️ <strong>Munición Máxima:</strong> Puedes cargar más balas</li>
+                    <li>⬆️ <strong>Cadencia:</strong> Disparos más rápidos (algunos rifles)</li>
+                    <li>⬆️ <strong>Precisión:</strong> Menos dispersión en ráfagas</li>
+                </ul>
+
+                <div class="tip-box">
+                    <strong>Consejo de Dinero:</strong> En modo Profesional, busca todos los tesoros y vénde los que no uses. El dinero es tan importante como la munición.
+                </div>
+            </div>
+        </section>
+
+        <!-- SISTEMA DE PUNTUACIÓN Y RECOMPENSAS -->
+        <section class="guide-section">
+            <h2 class="section-heading">Sistema de Puntuación y Recompensas</h2>
+            <p>RE5 te da puntuaciones al final de cada capítulo. Aquí explican cómo funcionan:</p>
+
+            <div class="scoring-system">
+                <h3>Factores de Puntuación:</h3>
+                <ul class="scoring-factors">
+                    <li>⏱️ <strong>Velocidad:</strong> Completar rápido da más puntos</li>
+                    <li>💀 <strong>Muertes:</strong> Menos muertes = más puntos</li>
+                    <li>🎯 <strong>Precisión:</strong> Tus disparos acertados / totales</li>
+                    <li>👥 <strong>Asistencias:</strong> Ayuda a tu compañero</li>
+                    <li>💶 <strong>Dinero Recolectado:</strong> Cuanto dinero encontraste</li>
+                </ul>
+
+                <h3>Rangos de Recompensa:</h3>
+                <div class="ranking-table">
+                    <div class="rank gold">⭐ <strong>S:</strong> Puntuación perfecta - Recompensa especial</div>
+                    <div class="rank silver">⭐ <strong>A:</strong> Muy bueno - Dinero extra</div>
+                    <div class="rank bronze">⭐ <strong>B:</strong> Bueno - Dinero moderado</div>
+                    <div class="rank common">⭐ <strong>C:</strong> Aceptable - Dinero mínimo</div>
+                </div>
+
+                <p><strong>Nota:</strong> Los rangos no afectan el progreso, solo las recompensas. Juega por diversión, no por rango.</p>
+            </div>
+        </section>
+
+        <!-- CONSEJOS GENERALES PARA PRINCIPIANTES -->
+        <section class="guide-section">
+            <h2 class="section-heading">Consejos Generales para Principiantes</h2>
+
+            <div class="general-tips-list">
+                <div class="tip-item">
+                    <h3>1. Juega en Coop si Puedes</h3>
+                    <p>RE5 fue diseñado para juego cooperativo. Si tienes opción, juega con un amigo. Es más divertido y fácil.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>2. No Tengas Prisa</h3>
+                    <p>RE5 no tiene límite de tiempo. Tómate tu tiempo para aprender patrones de enemigos y explorar.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>3. Aprende a Apuntar</h3>
+                    <p>La mecánica de apuntar es crucial. Practica el zoom y la puntería en los primeros capítulos.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>4. Guarda Antes de Jefes</h3>
+                    <p>Aunque hay autosave, siempre guarda manualmente antes de un jefe importante.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>5. Combina Hierbas Estratégicamente</h3>
+                    <p>Verde + Roja = Cura completa. Verde + Verde = cura mayor. Esto es tu economía de salud.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>6. Usa Hierbas Lentamente</h3>
+                    <p>No desperdicies hierbas en combate casual. Guárdalas para jefes y momentos críticos.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>7. Explora Todo</h3>
+                    <p>RE5 es lineal pero hay áreas secundarias con dinero y objetos. Explora cada rincón.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>8. No Abandones en Profesional</h3>
+                    <p>Si estás en Profesional y fallas 20 veces en un jefe, vuelve a Normal. No es vergüenza.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>9. Revisa Tu Inventario Constantemente</h3>
+                    <p>Un inventario desorganizado es tu peor enemigo. Organiza entre combates.</p>
+                </div>
+
+                <div class="tip-item">
+                    <h3>10. Diviértete</h3>
+                    <p>RE5 es un juego AAA bien pulido. Disfruta de la experiencia, la acción y la historia.</p>
+                </div>
+            </div>
+
+            <div class="tip-box final-tip">
+                <strong>Recuerda:</strong> Este es tu primer viaje a Kijuju. Es normal que pierdas, que falle, que te equivoques. Cada muerte es una oportunidad para aprender. ¡Buena suerte, agente!
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Resident Evil 5 Survival Guide - Sobrevive en Kijuju. Guía comunitaria no oficial.</p>
+    </footer>
+
+</body>
+</html>
